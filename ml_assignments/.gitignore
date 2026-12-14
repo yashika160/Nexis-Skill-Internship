@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+house_price_prediction/data/
+house_price_prediction/outputs/
+.DS_Store
